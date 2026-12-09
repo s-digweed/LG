@@ -2,7 +2,7 @@ name: Update LG Channels EPG
 
 on:
   schedule:
-    - cron: '23 */2 * * *'    # every 2 hours at :23 (off the top of the hour)
+    - cron: '23 */12 * * *'    # every 2 hours at :23 (off the top of the hour)
   workflow_dispatch:
 
 permissions:
