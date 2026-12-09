@@ -1,0 +1,46 @@
+name: Update LG Channels EPG
+
+on:
+  schedule:
+    - cron: '23 */2 * * *'    # every 2 hours at :23 (off the top of the hour)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lg-epg
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.KEEPALIVE_PAT || github.token }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Build guide (rolling merge)
+        run: python lg_epg.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add lg_us.xml.gz lg_us.m3u lg_fields.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Update LG US guide"
+          git pull --rebase origin main || git rebase --abort
+          git push --force-with-lease
+        
