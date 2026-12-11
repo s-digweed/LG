@@ -15,17 +15,17 @@
   "captionList": [],
   "description": "Always LIVE. 24/7. Raw & unfiltered breaking news, live events and stories from across the nation.",
   "duration": "14400",
-  "endDateTime": "2026-12-11T07:00:00Z",
+  "endDateTime": "2026-12-11T11:00:00Z",
   "engGenreName": "News",
   "engSecondGenreName": null,
   "firstGenreId": "59",
   "imageUrl": "https://d3bd0tgyk368z1.cloudfront.net/resized_images/FOXLIVENOW/resized_d58fcd4306ae691786f929e4e686eeb4c122387b29e062b7a625290511a4e8e3_livenowrawunfilterednonstopnews1920x1080pjpg_400_225.png",
   "previewImgUrl": "https://d3rimcir91uaav.cloudfront.net/37957-196120-PX_196120_LG_LiveNow_Logo_V2_1920x1080_001.jpg",
-  "programId": "FOXLIVENOW_Liv12102026220000LiveNOW_US",
+  "programId": "FOXLIVENOW_Liv12112026020000LiveNOW_US",
   "programTitle": "LiveNOW from FOX",
   "ratingCode": "TV-14",
   "secondGenreId": null,
-  "startDateTime": "2026-12-11T03:00:00Z",
+  "startDateTime": "2026-12-11T07:00:00Z",
   "thumbnailUrl": "https://d3bd0tgyk368z1.cloudfront.net/resized_images/FOXLIVENOW/resized_d58fcd4306ae691786f929e4e686eeb4c122387b29e062b7a625290511a4e8e3_livenowrawunfilterednonstopnews1920x1080pjpg_768_432.jpeg"
  }
 }
