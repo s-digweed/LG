@@ -211,6 +211,8 @@ https://wurlrainbowmedia.global.transmit.live/hls/68c49fa109574e8405506cb6/v1/am
 https://amg00788-amg00788c2-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00788-amg00788c2-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="foxweather_foxwt_US" tvg-name="Fox Weather" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/fox-weather/FoxWeather_White_Logo_400x200.png" group-title="News",Fox Weather
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01542-foxweatherllc-foxweather-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="france24gb_fra24gb_US" tvg-name="France24" tvg-logo="https://d325q51bzx1jj.cloudfront.net/FRA24/400x200-f24-fast.png" group-title="News",France24
+https://amg00106-amg00106c1-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00106-amg00106c1-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="foxlivenow_foxlivenow_US" tvg-name="LiveNOW from FOX" tvg-logo="https://d3rimcir91uaav.cloudfront.net/Logo_800x200.png" group-title="News",LiveNOW from FOX
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="us-alticeusanewsinc_news12newyork_1" tvg-name="News 12 New York" tvg-logo="http://img.platform.wurl.dev/channel/1721/lg/a3ad6c/LG-Logo-PNG-100x100_v2.png" group-title="News",News 12 New York
