@@ -58,7 +58,7 @@ FIELDS = {"channel": {}, "programme": {}}
 
 
 # ── text clean-up (IPTVBoss chokes on control characters, U+FFFD, zero-width spaces, BOMs) ──
-_BAD_CHARS = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f�​-‍⁠﻿­]")
+_BAD_CHARS = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\ufffd\u200b-\u200d\u2060\ufeff\u00ad\ufffe\uffff\ud800-\udfff]")
 
 def tidy(text):
     if not text:
@@ -255,26 +255,31 @@ def merge(new, old_chans, old_progs):
 
 
 # ── write ──
+def xs(v):
+    """Every value written to the guide, URLs and ids included: XML 1.0-illegal characters dropped
+    (never replaced with U+FFFD). Titles etc. are already clean via tidy(); this covers the rest."""
+    return _BAD_CHARS.sub("", str(v or ""))
+
 def write_xml(chans):
     tv = ET.Element("tv", {"generator-info-name": "lg-channels-rolling-epg"})
     for cid, ch in chans.items():
-        c = ET.SubElement(tv, "channel", {"id": cid})
-        ET.SubElement(c, "display-name").text = ch["name"]
+        c = ET.SubElement(tv, "channel", {"id": xs(cid)})
+        ET.SubElement(c, "display-name").text = xs(ch["name"])
         if ch["logo"]:
-            ET.SubElement(c, "icon", {"src": ch["logo"]})
+            ET.SubElement(c, "icon", {"src": xs(ch["logo"])})
     for cid, ch in chans.items():
         for p in ch["progs"]:
             e = ET.SubElement(tv, "programme", {"start": xmltv_time(p["start"]),
-                                                "stop": xmltv_time(p["stop"]), "channel": cid})
-            ET.SubElement(e, "title", {"lang": "en"}).text = p["title"]
+                                                "stop": xmltv_time(p["stop"]), "channel": xs(cid)})
+            ET.SubElement(e, "title", {"lang": "en"}).text = xs(p["title"])
             if p.get("sub"):
-                ET.SubElement(e, "sub-title", {"lang": "en"}).text = p["sub"]
+                ET.SubElement(e, "sub-title", {"lang": "en"}).text = xs(p["sub"])
             if p["desc"]:
-                ET.SubElement(e, "desc", {"lang": "en"}).text = p["desc"]
+                ET.SubElement(e, "desc", {"lang": "en"}).text = xs(p["desc"])
             if p["category"]:
-                ET.SubElement(e, "category", {"lang": "en"}).text = p["category"]
+                ET.SubElement(e, "category", {"lang": "en"}).text = xs(p["category"])
             if p["icon"]:
-                ET.SubElement(e, "icon", {"src": p["icon"]})
+                ET.SubElement(e, "icon", {"src": xs(p["icon"])})
             if p.get("ep"):                                       # house format: "S03 E07" + xmltv_ns
                 s_, e_ = p.get("season"), p["ep"]
                 ET.SubElement(e, "episode-num", {"system": "xmltv_ns"}).text = \
@@ -283,7 +288,7 @@ def write_xml(chans):
                     (f"S{s_:02d} E{e_:02d}" if s_ else f"E{e_:02d}")
             if p.get("rating"):
                 r = ET.SubElement(e, "rating")
-                ET.SubElement(r, "value").text = p["rating"]
+                ET.SubElement(r, "value").text = xs(p["rating"])
     body = b'<?xml version="1.0" encoding="UTF-8"?>' + ET.tostring(tv, encoding="utf-8")   # flat: no indentation
     with gzip.open(OUT_XML_GZ + ".tmp", "wb", compresslevel=9) as f:
         f.write(body)
@@ -296,7 +301,7 @@ def write_m3u(new):
         if not ch["url"]:
             continue
         name = ch["name"].replace(",", " ")
-        lines.append(f'#EXTINF:-1 tvg-id="{cid}" tvg-name="{name}" tvg-logo="{ch["logo"]}" '
+        lines.append(f'#EXTINF:-1 tvg-id="{xs(cid)}" tvg-name="{name}" tvg-logo="{xs(ch["logo"])}" '
                      f'group-title="{ch["group"]}",{name}')
         lines.append(ch["url"])
     with open(OUT_M3U, "w", encoding="utf-8") as f:
