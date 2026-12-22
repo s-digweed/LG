@@ -137,8 +137,6 @@ https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8
 https://wurljansonmedia.global.transmit.live/hls/69029561e0b3f0f215eef867/playlist.m3u8
 #EXTINF:-1 tvg-id="pbsretro_pbsrt_US" tvg-name="PBS Retro" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/pbs/PBSRetro_LG_Channel_Logo_800x200.png" group-title="Kids",PBS Retro
 https://amg02333-pbs-amg02333c6-lg-us-3175.playouts.now.amagi.tv/playlist/amg02333-pbsdistributionfast-pbsretro-lgus/playlist.m3u8
-#EXTINF:-1 tvg-id="99992510" tvg-name="Rainbow Ruby" tvg-logo="https://image.xumo.com/v1/channels/channel/99992510/400x200.png?type=white_cropped" group-title="Kids",Rainbow Ruby
-https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="99992516" tvg-name="Sonic The Hedgehog" tvg-logo="https://image.xumo.com/v1/channels/channel/99992516/400x200.png?type=white_cropped" group-title="Kids",Sonic The Hedgehog
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="99992514" tvg-name="Strawberry Shortcake" tvg-logo="https://image.xumo.com/v1/channels/channel/99992514/400x200.png?type=white_cropped" group-title="Kids",Strawberry Shortcake
