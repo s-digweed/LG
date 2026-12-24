@@ -11,6 +11,8 @@ https://tmbijukin.global.transmit.live/hls/68d461e7f18d36c39be99d57/v1/jukin_fai
 https://wurlgameshownetwork.global.transmit.live/hls/68d16b590531b397b61a778d/v1/gsn_cinevault_70s_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="ghosts_amg00353c96_us" tvg-name="Ghosts" tvg-logo="https://db6iftd8li11q.cloudfront.net/Ghosts/LG-Logo-PNG-400x200px.png" group-title="Comedy",Ghosts
 https://amg00353-amg00353c96-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00353-amg00353c96-amgplt0023/playlist.m3u8
+#EXTINF:-1 tvg-id="FREQ1648-US" tvg-name="GREAT Comedy" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gsn/channels/1648-400x200.png" group-title="Comedy",GREAT Comedy
+https://45ae4dad44a34d21abd36eaf27eb7590.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/Linear-1648-GREAT-COMEDY-LG_US/playlist.m3u8
 #EXTINF:-1 tvg-id="johnnycarson_jhcrn_US" tvg-name="Johnny Carson TV" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/shoutfactory/LG_JCARTV_Logo_800x200_WHITE.png" group-title="Comedy",Johnny Carson TV
 https://amg00163-shoutfactoryfast-amg00163c2-lg-us-860.playouts.now.amagi.tv/playlist/amg00163-shoutfactory1-johnnycarsontv-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="us-scripps_laffmore_1" tvg-name="Laff More" tvg-logo="http://img.platform.wurl.dev/channel/1498/lg/d22c6a/LG-Logo-PNG-100x100_v2.png" group-title="Comedy",Laff More
@@ -55,18 +57,20 @@ https://linear-1726.frequency.stream/dist/lg-us/1726/hls/master/playlist.m3u8
 https://linear-938.frequency.stream/dist/lg-us/938/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="FREQ796" tvg-name="BritBox Mysteries" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/bbc/channels/796-400x200.png" group-title="Drama",BritBox Mysteries
 https://linear-796.frequency.stream/dist/lg-us/796/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="FREQ1660-US" tvg-name="Dawson's Creek - Party of Five" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gsn/channels/1660-400x200.png" group-title="Drama",Dawson's Creek - Party of Five
+https://422be2766bb04e09b0ecad9b43b567c0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1660-Dawson-Creek-PartyofFive-LG_US/playlist.m3u8
 #EXTINF:-1 tvg-id="heartlandclassic_hrtcl_US" tvg-name="Heartland" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/heartlandclassic_lgus/heartland_logo_400x200.png" group-title="Drama",Heartland
 https://amg00353-amg00353c68-lg-us-9888.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00353-lionsgatetvfast-heartlandclassic-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="us-scripps_ion_1" tvg-name="ION" tvg-logo="http://img.platform.wurl.dev/channel/1116/lg/c1228b/LG-Logo-PNG-100x100_v1.png" group-title="Drama",ION
 https://wurlewscripps.global.transmit.live/hls/68962b3c9b574d4b1045a55a/v1/scripps_ion_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="us-scripps_ionmystery_1" tvg-name="ION Mystery" tvg-logo="http://img.platform.wurl.dev/channel/1206/lg/4adf47/LG-Logo-PNG-100x100_v2.png" group-title="Drama",ION Mystery
 https://wurlewscripps.global.transmit.live/hls/68f94986a2037bf6aaa6d716/v1/scripps_ionmystery_1/lg_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-id="otspr_otspr_US" tvg-name="Outersphere" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/Outersphere/Outersphere_log.png" group-title="Drama",Outersphere
-https://amg00353-amg00353c17-lg-us-6063.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="pulse_amg00353c89_us" tvg-name="Pulse" tvg-logo="https://db6iftd8li11q.cloudfront.net/Pulse/LG-Logo-PNG-400x200.png" group-title="Drama",Pulse
 https://amg00353-amg00353c89-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00353-amg00353c89-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="rookieblue_amg00353c42_us" tvg-name="Rookie Blue" tvg-logo="https://db6iftd8li11q.cloudfront.net/RookieBlue_Logo_400x200.png" group-title="Drama",Rookie Blue
 https://amg00353-amg00353c42-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00353-amg00353c42-amgplt0023/playlist.m3u8
+#EXTINF:-1 tvg-id="FREQ1718-US" tvg-name="The Shield - Rescue Me" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gsn/channels/1718-400x200.png" group-title="Drama",The Shield - Rescue Me
+https://2b14b87298f5429ab6334ec097acf3f7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1718-Rescue-Me-The-Shield-LG_US/playlist.m3u8
 #EXTINF:-1 tvg-id="abcentertains_entert_US" tvg-name="ABC Entertains Australia" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/abcau/Lglogos/ABC-Entertains-Logo-400x200px.png" group-title="Entertainment",ABC Entertains Australia
 https://amg00672-amg00672c9-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00672-amg00672c9-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="us-amc_anime_x_hidive_1" tvg-name="ANIME x HIDIVE" tvg-logo="http://img.platform.wurl.dev/channel/1398/lg/ab8828/LG-Logo-PNG-100x100_v1.png" group-title="Entertainment",ANIME x HIDIVE
@@ -95,12 +99,12 @@ https://amg01705-amg01705c1-amgplt0023.playout.now3.amagi.tv/playlist/amg01705-a
 https://amg00567-estrellamedia-amg00567c1-lg-us-809.playouts.now.amagi.tv/playlist/amg00567-estrellamediafast-estrellagames-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="haunttvus_hntus_US" tvg-name="Haunt TV US" tvg-logo="https://d2y2gft5545ze9.cloudfront.net/HauntTV_200pxHigh_LG_ChannelAssets_White.png" group-title="Entertainment",Haunt TV US
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantllc-haunttv-lgus/playlist.m3u8
-#EXTINF:-1 tvg-id="hersphere_movsf_US" tvg-name="Hersphere" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/hersphere/HerSphere_LGLaunch_Guide_Logo_White_Stacked_800x200.png" group-title="Entertainment",Hersphere
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-hersphere-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="historyandwarfarenowmainus_amg01515c89_us" tvg-name="History and Warfare" tvg-logo="https://d326zal162nowe.cloudfront.net/Images/S3/LG_HistoryWarfare_Logo_400x200.png" group-title="Entertainment",History and Warfare
 https://amg01515-amg01515c89-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg01515-amg01515c89-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="FREQ874" tvg-name="Horror by ALTER" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gunpowderandsky/channels/874-400x200.png" group-title="Entertainment",Horror by ALTER
 https://linear-874.frequency.stream/dist/lg-us/874/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="indepthwithgrahambensinger_amg24822c1_us" tvg-name="In Depth with Graham Bensinger" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/InDepthGraham/InDepth_With_Bensinger_Logo_400x200.png" group-title="Entertainment",In Depth with Graham Bensinger
+https://amg24822-amg24822c1-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg24822-amg24822c1-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="99992283" tvg-name="It's Showtime at the Apollo" tvg-logo="https://image.xumo.com/v1/channels/channel/99992283/400x200.png?type=white_cropped" group-title="Entertainment",It's Showtime at the Apollo
 https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="lionsgatenetwork_amg00353c94_us" tvg-name="Lionsgate Network" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/LG-Logo-PNG-400x200px.png" group-title="Entertainment",Lionsgate Network
@@ -113,10 +117,10 @@ https://linear-1287.frequency.stream/dist/lg-us/1287/hls/master/playlist.m3u8
 https://amg30859-amg30859c1-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg30859-amg30859c1-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="FREQ190-US" tvg-name="Reelz Famous & Infamous" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/reelz/channels/190-FamousInfamousLogo_WhiteStacked_400x200.png" group-title="Entertainment",Reelz Famous & Infamous
 https://linear-190.frequency.stream/dist/lg-us/190/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="tribeca_tribe_US" tvg-name="Tribeca" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/tribeca/Tribeca_Logo_800w200h.png" group-title="Entertainment",Tribeca
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02507-giantpictures-tribeca-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="FREQ901" tvg-name="Yu-Gi-Oh!" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/cineverse/channels/yu-gi-oh-400x200.png" group-title="Entertainment",Yu-Gi-Oh!
 https://linear-901.frequency.stream/dist/lg-us/901/hls/master/playlist_lg.m3u8
+#EXTINF:-1 tvg-id="FREQ1647-US" tvg-name="America Says" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/gsn/channels/1647-400x200.png" group-title="Game Shows",America Says
+https://591b2aa4bb91462b8357472b65156da8.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/Linear-1647-AMERICA-SAYS-LG_US/playlist.m3u8
 #EXTINF:-1 tvg-id="buzzr_buzzr_US" tvg-name="Buzzr" tvg-logo="https://d3p7no563qx06c.cloudfront.net/EPG/S3/images/buzzr_logo.png" group-title="Game Shows",Buzzr
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00145-fremantlemedian-buzzr-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="dornod_dornodlgus_US" tvg-name="Deal or No Deal" tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/DORNOD/DOND-LG_LOGO_White_800x200.png" group-title="Game Shows",Deal or No Deal
@@ -261,8 +265,6 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8
 https://amg02189-amg02189c1-lg-us-7233.playouts.now.amagi.tv/playlist/amg02189-spyglass-projectrunway-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="placesandspaces8min_amg00145c20_us" tvg-name="The Great Christmas Light Fight" tvg-logo="https://d8pcmqd7sjyf2.cloudfront.net/LG2026/LG_Places&Spaces_GCLF_White_Transparent_Logo_400x200.png" group-title="Reality",The Great Christmas Light Fight
 https://amg00145-amg00145c20-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00145-amg00145c20-amgplt0023/playlist.m3u8
-#EXTINF:-1 tvg-id="theosbournes_alreallgus_US" tvg-name="The Osbournes" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/TheOsbournes-LG_LOGO_400x200.png" group-title="Reality",The Osbournes
-https://banijay-allreal-lg-us.amagi.tv/hls/amagi_hls_data_lgAAAAAAA-banijay-allreal-lg-us/CDN/master.m3u8
 #EXTINF:-1 tvg-id="us-aenetworks_torque_1" tvg-name="Torque" tvg-logo="http://img.platform.wurl.dev/channel/1052/lg/bfedd1/LG-Logo-PNG-100x100_v3.png" group-title="Reality",Torque
 https://aenetworks.global.transmit.live/hls/68b7814f793640e982cd6718/v1/aenetworks_torque_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="99993104" tvg-name="Untold Stories of the ER" tvg-logo="https://image.xumo.com/v1/channels/channel/99993104/400x200.png?type=white_cropped" group-title="Reality",Untold Stories of the ER
@@ -279,8 +281,18 @@ https://amg00658-amg00658c11-lg-us-7531.playouts.now.amagi.tv/playlist/amg00658-
 https://amg00658-amg00658c105-lg-us-7334.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-hollywoodymasus-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="narcodrama_amg00658c13eng_US" tvg-name="Canela.TV Narco-Drama" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-Narco_Drama-white-logo_400x200.png" group-title="Spanish Language",Canela.TV Narco-Drama
 https://amg00658-amg00658c13-lg-us-7400.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-narcodramaltus-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="cinedehorror_amg02724c2eng_US" tvg-name="Cine de Horror" tvg-logo="https://d2mxb63djushzm.cloudfront.net/somos_fast/Cine-de-horror-white-400x200px.png" group-title="Spanish Language",Cine de Horror
+https://amg02724-amg02724c1-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg02724-amg02724c1-amgplt0023/playlist.m3u8
+#EXTINF:-1 tvg-id="cineenespanol_amg02724c1eng_US" tvg-name="Cine en Español" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/somos/Cine_en_espanol_lg_400x200.png" group-title="Spanish Language",Cine en Español
+https://amg02724-amg02724c3-amgplt0023.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg02724-amg02724c3-amgplt0023/playlist.m3u8
+#EXTINF:-1 tvg-id="99993101" tvg-name="Cine Romántico" tvg-logo="https://image.xumo.com/v1/channels/channel/99993101/400x200.png?type=white_cropped" group-title="Spanish Language",Cine Romántico
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="pasionlatina_amg00658c99eng_US" tvg-name="Novelas y Dramas" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/canelatv/CTV-LG-Logo-Novelas_y_Drama-400x200.png" group-title="Spanish Language",Novelas y Dramas
 https://amg00658-amg00658c99-lg-us-7506.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionlatina-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="us-hemisphere_todocine_1" tvg-name="Todo Cine" tvg-logo="http://img.platform.wurl.dev/channel/1333/lg/ab4455/LG-Logo-PNG-100x100_v1.png" group-title="Spanish Language",Todo Cine
+https://wurlhemispheremedia.global.transmit.live/hls/6ae904eb4c7c44f713b0ae75/v1/hemisphere_todocine_1/lg_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="us-hemisphere_wapaplus_1" tvg-name="WAPA+" tvg-logo="http://img.platform.wurl.dev/channel/1616/lg/a6202f/LG-Logo-PNG-100x100_v1.png" group-title="Spanish Language",WAPA+
+https://wurlhemispheremedia.global.transmit.live/hls/6ae9002ae1101a8ebbae3ea2/v1/hemisphere_wapaplus_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="us-tripleb_billiardtv_1" tvg-name="Billiard TV" tvg-logo="http://img.platform.wurl.dev/channel/1288/lg/0bc2e9/LG-Logo-PNG-100x100_v2.png" group-title="Sports",Billiard TV
 https://wurltripleb.global.transmit.live/hls/695eb1b16eecf118ae98dc9f/v1/tripleb_billiardtv_1/lg_us/latest/main/hls/billi.m3u8
 #EXTINF:-1 tvg-id="FREQ11-US" tvg-name="BOOT" tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/oneworld/channels/boot400x200.png" group-title="Sports",BOOT
@@ -323,6 +335,8 @@ https://amg01444-amg01444c3-lg-us-3412.playouts.now.amagi.tv/playlist/amg01444-t
 https://amg00378-mavtv-amg00378c4-lg-us-1984.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-mavtvselectdomestic-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="ryzsports_ryzspo_US" tvg-name="RYZ Sports" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/ryz/Lglogos/Ryz_AllWhiteLogo_400x200_for%20LG.png" group-title="Sports",RYZ Sports
 https://amg27125-amg27125c1-amgplt0023.playout.now3.amagi.tv/playlist/amg27125-amg27125c1-amgplt0023/playlist.m3u8
+#EXTINF:-1 tvg-id="skisnowboardworldcup_sswcp_US" tvg-name="Ski & Snowboard World Cup" tvg-logo="https://d3bd0tgyk368z1.cloudfront.net/feeds/images/C15studio/Ski&SnowboardWorldCup_400x200.png" group-title="Sports",Ski & Snowboard World Cup
+https://amg12058-amg12058c16-amgplt0023.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg12058-amg12058c16-amgplt0023/playlist.m3u8
 #EXTINF:-1 tvg-id="sportsgridus_sgridus_US" tvg-name="SportsGrid" tvg-logo="https://d21yoskxc561nh.cloudfront.net/SG-LIVE-BLACK-ON-ALPHA-OCT-800X200.png" group-title="Sports",SportsGrid
 https://sportsgrid-lg-us.amagi.tv/hls/amagi_hls_data_sportsgri-sportsgrid-lgus/CDN/master.m3u8
 #EXTINF:-1 tvg-id="us-stadium_gracenote" tvg-name="Stadium" tvg-logo="http://img.platform.wurl.dev/channel/160/lg/651255/LG-Logo-PNG-100x100_v1.png" group-title="Sports",Stadium
