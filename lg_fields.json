@@ -13,19 +13,19 @@
  "programme": {
   "captionFlag": true,
   "captionList": [],
-  "description": "Viewer-shot Christmas lights turn your TV into a bright holiday postcard Christmas morning.",
-  "duration": "18000",
-  "endDateTime": "2026-12-25T16:30:00Z",
+  "description": "Always LIVE. 24/7. Raw & unfiltered breaking news, live events and stories from across the nation.",
+  "duration": "9000",
+  "endDateTime": "2026-12-25T19:00:00Z",
   "engGenreName": "News",
   "engSecondGenreName": null,
   "firstGenreId": "59",
-  "imageUrl": "https://d3bd0tgyk368z1.cloudfront.net/resized_images/FOXLIVENOW/resized_452f5820cce26818c9a5165ad30d83d91137ee50d71ae3b96d1066e0d033d4e7_2026holidaylightsmarathonepgjpg_400_225.png",
+  "imageUrl": "https://d3bd0tgyk368z1.cloudfront.net/resized_images/FOXLIVENOW/resized_10f350f21586f687ee8e06f8f42fff303687ccaeb3326656480ee839479bf9c2_1920x1080alwaysliveimagejpg_400_225.png",
   "previewImgUrl": "https://d3rimcir91uaav.cloudfront.net/37957-196120-PX_196120_LG_LiveNow_Logo_V2_1920x1080_001.jpg",
-  "programId": "FOXLIVENOW_Hol12252026063000LiveNOW_US",
-  "programTitle": "Holiday Lights Marathon",
+  "programId": "FOXLIVENOW_Liv12252026113000LiveNOW_US",
+  "programTitle": "LiveNOW from FOX",
   "ratingCode": "TV-14",
   "secondGenreId": null,
-  "startDateTime": "2026-12-25T11:30:00Z",
-  "thumbnailUrl": "https://d3bd0tgyk368z1.cloudfront.net/resized_images/FOXLIVENOW/resized_452f5820cce26818c9a5165ad30d83d91137ee50d71ae3b96d1066e0d033d4e7_2026holidaylightsmarathonepgjpg_768_432.jpeg"
+  "startDateTime": "2026-12-25T16:30:00Z",
+  "thumbnailUrl": "https://d3bd0tgyk368z1.cloudfront.net/resized_images/FOXLIVENOW/resized_10f350f21586f687ee8e06f8f42fff303687ccaeb3326656480ee839479bf9c2_1920x1080alwaysliveimagejpg_768_432.jpeg"
  }
 }
