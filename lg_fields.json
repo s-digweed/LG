@@ -15,17 +15,17 @@
   "captionList": [],
   "description": "Watch live fireworks all day and ring in 2027 with New Year’s Eve celebrations across the world.",
   "duration": "14400",
-  "endDateTime": "2027-01-01T03:00:00Z",
+  "endDateTime": "2027-01-01T07:00:00Z",
   "engGenreName": "News",
   "engSecondGenreName": null,
   "firstGenreId": "59",
   "imageUrl": "https://d3bd0tgyk368z1.cloudfront.net/resized_images/FOXLIVENOW/resized_2fa5df74316f32f8a357bbd499d6567b529aeb26d0f27789d1bab7603379e0ad_newyearsnow2027epgjpg_400_225.png",
   "previewImgUrl": "https://d3rimcir91uaav.cloudfront.net/37957-196120-PX_196120_LG_LiveNow_Logo_V2_1920x1080_001.jpg",
-  "programId": "FOXLIVENOW_New12312026180000LiveNOW_US",
+  "programId": "FOXLIVENOW_New12312026220000LiveNOW_US",
   "programTitle": "New Years NOW 2027",
   "ratingCode": "TV-14",
   "secondGenreId": null,
-  "startDateTime": "2026-12-31T23:00:00Z",
+  "startDateTime": "2027-01-01T03:00:00Z",
   "thumbnailUrl": "https://d3bd0tgyk368z1.cloudfront.net/resized_images/FOXLIVENOW/resized_2fa5df74316f32f8a357bbd499d6567b529aeb26d0f27789d1bab7603379e0ad_newyearsnow2027epgjpg_768_432.jpeg"
  }
 }
